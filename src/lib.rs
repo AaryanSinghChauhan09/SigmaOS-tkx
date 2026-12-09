@@ -1,5 +1,9 @@
 //! tkx — backend-dispatch library.
+//!
+//! Plus a tkx model: Tcl command/substitution parser, Tk widget tree,
+//! pack/grid/place geometry, bindings, option database, script exec.
 #![forbid(unsafe_code)]
+pub mod tkx;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};

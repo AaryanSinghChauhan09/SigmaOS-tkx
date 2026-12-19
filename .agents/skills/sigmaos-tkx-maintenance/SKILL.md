@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tkx-maintenance
-description: Maintain SigmaOS-tkx (system): tkx platform GUI toolkit component
+description: "Maintain SigmaOS-tkx (system): tkx platform GUI toolkit component"
 ---
 
 # SigmaOS-tkx Maintenance & Parity Skill

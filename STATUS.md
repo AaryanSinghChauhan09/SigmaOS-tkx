@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tkx platform GUI toolkit component
+- **Description:** tkx multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tkx` · Version `0.1.0` · Kind `gui_toolkit` · Category `Platform`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

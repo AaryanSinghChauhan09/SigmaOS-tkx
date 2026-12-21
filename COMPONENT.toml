@@ -3,7 +3,7 @@ name = "SigmaOS-tkx"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tkx platform GUI toolkit component"
+description = "tkx multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]

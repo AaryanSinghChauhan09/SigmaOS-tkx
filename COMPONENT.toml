@@ -7,7 +7,7 @@ description = "tkx multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tkx"]
 depends_on = []
 
 [maturity]

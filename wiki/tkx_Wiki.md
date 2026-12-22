@@ -4,7 +4,7 @@ tkx platform GUI toolkit component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tkx`
 - **Maturity:** Implemented
 - **Language:** rust
 

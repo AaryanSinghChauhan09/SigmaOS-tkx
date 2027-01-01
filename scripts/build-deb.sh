@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: tkx multicall CLI - backend dispatch over system tools
- tkx multicall CLI - backend dispatch over system tools
+ SigmaOS component: tkx multicall CLI - backend dispatch over system tools
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

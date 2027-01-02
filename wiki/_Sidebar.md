@@ -1,6 +1,7 @@
 ## SigmaOS-tkx
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tkx — Development Plan
 - [tkx_Wiki](tkx_Wiki.md) — SigmaOS-tkx Component Wiki
 
 ## Fleet

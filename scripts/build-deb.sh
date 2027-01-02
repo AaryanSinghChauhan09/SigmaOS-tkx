@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-tkx"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_tkx" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-tkx" \
         "${STAGE}/usr/bin/sigmaos-tkx"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-tkx/copyright"
